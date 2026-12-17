@@ -1,16 +1,15 @@
-## Hi there 👋
-
-<!--
-**buiminhduc2008/buiminhduc2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Xin chào, mình là Bùi Minh Đức 👋
+ 
+🎓 Mình là sinh viên năm nhất ngành **Công nghệ thông tin** tại **Trường Đại học Giao thông Vận tải (UTC)**.
+ 
+#### 🎯 Mục tiêu nghề nghiệp
+- **Ngắn hạn:** Nắm vững nền tảng lập trình, cấu trúc dữ liệu và giải thuật, tự xây dựng được ứng dụng Web hoàn chỉnh.
+- **Dài hạn:** Trở thành Backend / Full-stack Software Engineer.
+ 
+#### 💻 Kỹ năng đang học và công cụ
+- **Ngôn ngữ:** C, C++, SQL, HTML/CSS, JavaScript
+- **Công cụ:** Git, GitHub, VS Code, Linux cơ bản
+ 
+#### 📫 Liên hệ
+- **Email:** [email-cua-ban@gmail.com]
+- 
