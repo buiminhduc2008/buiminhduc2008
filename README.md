@@ -11,5 +11,5 @@
 - **Công cụ:** Git, GitHub, VS Code, Linux cơ bản
  
 #### 📫 Liên hệ
-- **Email:** [email-cua-ban@gmail.com]
+- **Email:** [duc261231534@lms.utc.edu.vn]
 - 
